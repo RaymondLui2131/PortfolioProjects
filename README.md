@@ -26,3 +26,4 @@ Airbnb Analyst.twbx
 Used a career survey to analyze people's feeling towards their jobs.\
 Files Used\
 Finalproject.pbix  
+collision-test-a
