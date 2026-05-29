@@ -25,4 +25,4 @@ Airbnb Analyst.twbx
 5. __Data Careers DashBoard (Power BI)__\
 Used a career survey to analyze people's feeling towards their jobs.\
 Files Used\
-Finalproject.pbix
+Finalproject.pbix  
